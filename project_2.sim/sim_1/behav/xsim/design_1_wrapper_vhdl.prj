@@ -1,0 +1,10 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../project_2.ip_user_files/bd/design_1/ipshared/f59c/src/ALU.vhd" \
+"../../../../project_2.ip_user_files/bd/design_1/ipshared/f59c/hdl/alu_axi_ip_v1_0_S00_AXI.vhd" \
+"../../../../project_2.ip_user_files/bd/design_1/ipshared/f59c/hdl/alu_axi_ip_v1_0.vhd" \
+"../../../../project_2.ip_user_files/bd/design_1/ip/design_1_alu_axi_ip_0_0/sim/design_1_alu_axi_ip_0_0.vhd" \
+"../../../../project_2.ip_user_files/bd/design_1/ip/design_1_rst_ps7_0_50M_0/sim/design_1_rst_ps7_0_50M_0.vhd" \
+
+# Do not sort compile order
+nosort
