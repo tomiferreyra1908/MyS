@@ -1,0 +1,30 @@
+17:29:46 INFO  : Registering command handlers for SDK TCF services
+17:29:48 INFO  : Launching XSCT server: xsct -n -interactive /home/tomas1908/Documents/CLP/project_2/project_2.sdk/temp_xsdb_launch_script.tcl
+17:29:52 INFO  : XSCT server has started successfully.
+17:29:52 INFO  : Successfully done setting XSCT server connection channel  
+17:29:53 INFO  : Successfully done setting SDK workspace  
+17:29:53 INFO  : Processing command line option -hwspec /home/tomas1908/Documents/CLP/project_2/project_2.sdk/design_1_wrapper.hdf.
+17:47:08 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+21:42:16 INFO  : Registering command handlers for SDK TCF services
+21:42:17 INFO  : Launching XSCT server: xsct -n -interactive /home/tomas1908/Documents/CLP/project_2/project_2.sdk/temp_xsdb_launch_script.tcl
+21:42:19 INFO  : XSCT server has started successfully.
+21:42:19 INFO  : Successfully done setting XSCT server connection channel  
+21:42:19 INFO  : Successfully done setting SDK workspace  
+21:42:19 INFO  : Processing command line option -hwspec /home/tomas1908/Documents/CLP/project_2/project_2.sdk/design_1_wrapper.hdf.
+21:42:19 INFO  : Checking for hwspec changes in the project design_1_wrapper_hw_platform_0.
+21:50:44 INFO  : Registering command handlers for SDK TCF services
+21:50:45 INFO  : Launching XSCT server: xsct -n -interactive /home/tomas1908/Documents/CLP/project_2/project_2.sdk/temp_xsdb_launch_script.tcl
+21:50:47 INFO  : XSCT server has started successfully.
+21:50:47 INFO  : Successfully done setting XSCT server connection channel  
+21:50:47 INFO  : Successfully done setting SDK workspace  
+21:50:47 INFO  : Processing command line option -hwspec /home/tomas1908/Documents/CLP/project_2/project_2.sdk/design_1_wrapper.hdf.
+21:50:47 INFO  : Checking for hwspec changes in the project design_1_wrapper_hw_platform_0.
+21:50:49 INFO  : SDK has detected change in the last modified timestamps for source hardware specification file Source:1796345272000,  Project:1795982461000
+21:50:49 INFO  : The hardware specification for project 'design_1_wrapper_hw_platform_0' is different from /home/tomas1908/Documents/CLP/project_2/project_2.sdk/design_1_wrapper.hdf.
+21:50:49 INFO  : Copied contents of /home/tomas1908/Documents/CLP/project_2/project_2.sdk/design_1_wrapper.hdf into /design_1_wrapper_hw_platform_0/system.hdf.
+21:50:53 INFO  : Synchronizing projects in the workspace with the hardware platform specification changes.
+21:50:54 INFO  : 
+21:50:54 INFO  : Updating hardware inferred compiler options for Ip_Core_ALU.
+21:50:54 INFO  : Clearing existing target manager status.
+21:50:54 INFO  : Workspace synchronized with the new hardware specification file. Cleaning dependent projects...
+21:50:55 WARN  : Linker script will not be updated automatically. Users need to update it manually.
